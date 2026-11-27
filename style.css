@@ -1,0 +1,39 @@
+
+body {
+    margin: 0;
+    padding: 20px 10px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #533b17;
+}
+
+h1 {
+    color: white;
+}
+
+#board {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 5px;
+    max-width: 500px;
+    margin: 20px auto;
+    background: #4d2f07;
+    padding: 8px;
+    border-radius: 15px;
+}
+
+.cell {
+    aspect-ratio: 1;
+    background: #1e1000;
+    border-radius: 5px;
+    display: grid;
+    place-items: center;
+}
+
+.cell img {
+    background: #108dbb;
+    width: 85%;
+    height: 85%;
+    object-fit: contain;
+    pointer-events: none;
+}
